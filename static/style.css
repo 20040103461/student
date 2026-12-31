@@ -1,0 +1,404 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+  background: #f5f6f8;
+  color: #333;
+}
+
+.hidden {
+  display: none !important;
+}
+
+button {
+  padding: 8px 14px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f0f0f0;
+}
+
+button.primary {
+  background: #2b7de9;
+  border-color: #2b7de9;
+  color: #fff;
+}
+
+button.primary:hover {
+  background: #1f68c9;
+}
+
+button.danger {
+  color: #d33;
+}
+
+button.small {
+  padding: 4px 8px;
+  font-size: 13px;
+}
+
+input,
+select,
+textarea {
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+.error {
+  color: #d33;
+  font-size: 13px;
+}
+
+.hint {
+  color: #888;
+  font-size: 12px;
+}
+
+.muted {
+  color: #888;
+}
+
+/* ---------------- 登录 / 注册 ---------------- */
+.auth-wrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.auth-card {
+  width: 360px;
+  max-width: 100%;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.1);
+  padding: 28px;
+}
+
+.auth-card h1 {
+  margin: 0 0 20px;
+  font-size: 22px;
+  text-align: center;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.auth-tabs button {
+  flex: 1;
+}
+
+.auth-tabs button.active {
+  background: #2b7de9;
+  border-color: #2b7de9;
+  color: #fff;
+}
+
+.auth-card form label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.auth-card form input {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.auth-card form button[type="submit"] {
+  width: 100%;
+  margin-top: 6px;
+}
+
+.role-picker {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.role-picker .radio {
+  display: inline-block;
+  margin-right: 12px;
+  font-weight: normal;
+}
+
+.role-picker input {
+  width: auto;
+  margin-top: 0;
+}
+
+/* ---------------- 主界面 ---------------- */
+.topbar {
+  height: 56px;
+  background: #2b7de9;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.topbar .brand {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.user-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.user-box button {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #fff;
+}
+
+.user-box button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.layout {
+  display: flex;
+  min-height: calc(100vh - 56px);
+}
+
+.sidebar {
+  width: 180px;
+  background: #fff;
+  border-right: 1px solid #eee;
+  padding: 16px 0;
+  flex-shrink: 0;
+}
+
+.sidebar button {
+  display: block;
+  width: calc(100% - 32px);
+  margin: 4px 16px;
+  text-align: left;
+  border: none;
+  background: transparent;
+  border-radius: 4px;
+}
+
+.sidebar button:hover {
+  background: #f0f0f0;
+}
+
+.sidebar button.active {
+  background: #e8f1fd;
+  color: #2b7de9;
+  font-weight: bold;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.panel {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.06);
+}
+
+.panel h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.toolbar input {
+  flex: 1;
+  min-width: 160px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+th {
+  background: #fafafa;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 6px;
+}
+
+/* ---------------- 仪表盘统计卡片 ---------------- */
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.stat-card {
+  background: #f8fafd;
+  border: 1px solid #e8eef5;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.stat-card .num {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2b7de9;
+}
+
+.stat-card .label {
+  font-size: 13px;
+  color: #888;
+  margin-top: 4px;
+}
+
+/* ---------------- 公告 ---------------- */
+.announcement-item {
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.announcement-item h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.announcement-meta {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 8px;
+}
+
+.announcement-content {
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ---------------- 考勤 ---------------- */
+.att-remark {
+  width: 130px;
+}
+
+.att-status {
+  padding: 6px 8px;
+}
+
+.status-present { color: #2e8b57; }
+.status-late { color: #d48806; }
+.status-leave { color: #2b7de9; }
+.status-absent { color: #d33; }
+
+/* ---------------- 弹窗 ---------------- */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-content {
+  width: 440px;
+  max-width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.modal-content h2 {
+  margin-top: 0;
+}
+
+.modal-content label {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.modal-content input,
+.modal-content select,
+.modal-content textarea {
+  width: 100%;
+  margin-top: 4px;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+@media (max-width: 720px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 8px;
+  }
+
+  .sidebar button {
+    width: auto;
+    margin: 4px;
+  }
+}
