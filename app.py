@@ -6,6 +6,9 @@
       课程管理、成绩管理、成绩统计、公告管理、考勤管理、请假审批、
       学生自助服务、CSV 导出、操作日志。
 """
+
+"sdasd"
+"sadasdsadasd"
 import csv
 import io
 import os
